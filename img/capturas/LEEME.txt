@@ -1,0 +1,14 @@
+Capturas de la página de descarga (la boticaria 1.2.0)
+
+Poner acá una captura de cada sección de la app, en PNG, con estos nombres exactos:
+
+  inicio.png
+  comandos.png
+  juegos.png
+  propios.png
+  ia.png
+  ajustes.png
+  mas.png
+
+La página las muestra con el ancho del celular (se pensó para capturas de unos 360 x 780 px).
+Si una captura no está, su tarjeta se oculta sola: no queda hueco en la página.

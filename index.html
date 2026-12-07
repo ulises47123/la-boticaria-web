@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--
+    ==========================================================
+    DIRECCIONES DE DESCARGA: CAMBIAR AQUÍ
+    Cada botón de descarga tiene su URL en el atributo href y
+    el atributo data-descarga (identifica la versión).
+    La base provisional es la de la versión 1.2.0 nativa.
+    Si cambia el lugar de los APK, reemplazar la base en las
+    tres URL de abajo (buscar "releases/download").
+    ==========================================================
+  -->
+  <meta name="description" content="la boticaria 1.2.0: bot de WhatsApp para Android que se instala como cualquier app, sin Termux. Stickers, música, descargas, asistente con IA y comandos propios.">
+  <meta name="theme-color" content="#0E1017">
+  <title>la boticaria 1.2.0: bot de WhatsApp para Android</title>
+  <link rel="icon" href="img/icono-192.png" type="image/png">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#principal">Ir al contenido</a>
+
+  <header class="cabecera">
+    <a class="marca" href="#inicio">
+      <img src="img/logo.png" width="40" height="40" alt="">
+      <span>la boticaria</span>
+    </a>
+    <nav aria-label="Secciones de la página">
+      <ul>
+        <li><a href="#descargar">Descargar</a></li>
+        <li><a href="#instalar">Instalar</a></li>
+        <li><a href="#que-hace">Qué hace</a></li>
+        <li><a href="#capturas">Capturas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="principal">
+
+    <section class="heroe" id="inicio" aria-labelledby="titulo-principal">
+      <p class="etiqueta-version">Versión 1.2.0 · Android</p>
+      <h1 id="titulo-principal">la boticaria</h1>
+      <p class="bajada">La boticaria es un bot para WhatsApp que corre en tu propio celular Android. Hace stickers, busca música, baja videos, tiene un asistente con IA y comandos que creás vos.</p>
+      <p class="intro">Se instala como cualquier app. No hace falta Termux ni una PC. Después la vinculás a tu WhatsApp con un código QR o con un código.</p>
+    </section>
+
+    <section class="seccion" id="descargar" aria-labelledby="titulo-descargar">
+      <h2 id="titulo-descargar">Descargar</h2>
+      <p class="intro">Elegí el que corresponde a tu celular. Si no sabés, mirá «¿Cuál me sirve?» más abajo.</p>
+
+      <div class="descargas">
+        <article class="tarjeta-descarga principal-tarjeta">
+          <h3>Celulares modernos (64 bits)</h3>
+          <p>Es la recomendada: la versión completa para la mayoría de los celulares de los últimos años.</p>
+          <a class="boton principal" href="https://github.com/ulises47123/la-boticaria/releases/download/nativa-1.2.0/la-boticaria-nativa-1.2.0-arm64.apk" data-descarga="arm64" download>Descargar 1.2.0 (64 bits)</a>
+        </article>
+
+        <article class="tarjeta-descarga">
+          <h3>Celulares viejos (32 bits)</h3>
+          <p>Versión recortada, para celulares viejos que no pueden con la de 64 bits.</p>
+          <a class="boton" href="https://github.com/ulises47123/la-boticaria/releases/download/nativa-1.2.0/la-boticaria-nativa-1.2.0-arm32.apk" data-descarga="arm32" download>Descargar 1.2.0 (32 bits)</a>
+        </article>
+
+        <article class="tarjeta-descarga">
+          <h3>Versión 1.1.0 (clásica)</h3>
+          <p>La versión anterior, sin cambios. Usala solo si la nueva no te anda.</p>
+          <a class="boton" href="https://github.com/ulises47123/la-boticaria/releases/download/nativa-1.2.0/la-boticaria-1.1.0-arm64.apk" data-descarga="clasica" download>Descargar 1.1.0 (clásica)</a>
+        </article>
+      </div>
+
+      <details class="ayuda-detalle" id="cual-me-sirve">
+        <summary>¿Cuál me sirve?</summary>
+        <p>Si no sabés qué tenés, bajá la de 64 bits: anda en casi todos los celulares nuevos.</p>
+        <p><strong>Para saber si tu celular es de 64 o de 32 bits:</strong> entrá en Ajustes, después en Información del teléfono (o Acerca del teléfono) y buscá el procesador o la arquitectura.</p>
+        <ul class="lista">
+          <li>Si dice <strong>64 bits</strong>, <strong>arm64</strong> o <strong>ARMv8</strong>, usá la de 64 bits.</li>
+          <li>Si dice <strong>32 bits</strong>, <strong>armeabi</strong> o <strong>ARMv7</strong>, usá la de 32 bits.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="seccion" id="instalar" aria-labelledby="titulo-instalar">
+      <h2 id="titulo-instalar">Cómo se instala</h2>
+      <ol class="pasos">
+        <li>
+          <h3>Descargá el APK</h3>
+          <p>Tocá el botón que corresponde a tu celular (64 o 32 bits).</p>
+        </li>
+        <li>
+          <h3>Permitir la instalación</h3>
+          <p>Al abrir el APK, Android puede pedir permiso para instalar apps desconocidas. Permitilo para esa fuente (la app del navegador o de archivos que usaste para bajarlo).</p>
+        </li>
+        <li>
+          <h3>Instalar y abrir</h3>
+          <p>Tocá Instalar y, cuando termine, abrí la boticaria.</p>
+        </li>
+        <li>
+          <h3>Vincular WhatsApp</h3>
+          <p>En la app elegí vincular con QR o con código y seguí los pasos. En WhatsApp, entrá en Dispositivos vinculados y escaneá el código o ingresá el código que te muestra la app.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="seccion" id="que-hace" aria-labelledby="titulo-que-hace">
+      <h2 id="titulo-que-hace">Qué hace</h2>
+      <ul class="tarjetas">
+        <li class="tarjeta">
+          <h3>Stickers de imagen</h3>
+          <p>Mandá una foto y la boticaria la convierte en sticker.</p>
+          <p><code class="cmd">/s</code></p>
+        </li>
+        <li class="tarjeta">
+          <h3>Stickers animados</h3>
+          <p>Un video corto se vuelve un sticker con movimiento.</p>
+          <p><code class="cmd">/s</code></p>
+        </li>
+        <li class="tarjeta">
+          <h3>Stickers con sonido</h3>
+          <p>Un sticker animado que lleva el audio del video.</p>
+          <p><code class="cmd">/sa</code></p>
+        </li>
+        <li class="tarjeta">
+          <h3>Video circular</h3>
+          <p>Convierte un video en mensaje circular.</p>
+          <p><code class="cmd">/circular</code></p>
+        </li>
+        <li class="tarjeta">
+          <h3>Stickers desde un enlace</h3>
+          <p>Pegá el enlace de una imagen o de un video de una página y la boticaria arma el sticker.</p>
+          <p><code class="cmd">/s</code> <code class="cmd">/sa</code></p>
+        </li>
+        <li class="tarjeta">
+          <h3>Buscar música</h3>
+          <p>Escribí el nombre de una canción (o pegá un enlace). Manda la carátula, el título, el artista y el mp3.</p>
+          <p><code class="cmd">/buscar</code></p>
+        </li>
+        <li class="tarjeta">
+          <h3>Descargas de videos</h3>
+          <p>Baja videos de YouTube, TikTok, Instagram y otras páginas.</p>
+          <p><code class="cmd">/youtube</code> <code class="cmd">/ins</code></p>
+        </li>
+        <li class="tarjeta">
+          <h3>Asistente con IA</h3>
+          <p>Le hacés una pregunta y te responde. Podés ponerle el nombre que quieras.</p>
+          <p><code class="cmd">/nombre pregunta</code></p>
+        </li>
+        <li class="tarjeta">
+          <h3>Comandos propios</h3>
+          <p>Creá tus propias respuestas con texto, imágenes y GIF. Hasta 100 comandos, 50 imágenes y 50 GIF.</p>
+        </li>
+        <li class="tarjeta">
+          <h3>Juegos y economía</h3>
+          <p>Juegos con monedas para los grupos: ruleta, cara o cruz, diario, trabajar y banco. Vienen apagados: se prenden desde los ajustes. Robar y sacar gente del grupo vienen apagados siempre.</p>
+        </li>
+        <li class="tarjeta">
+          <h3>Prefijos configurables</h3>
+          <p>Elegí con qué símbolo empiezan los comandos. Por defecto son <code class="cmd">/</code>, <code class="cmd">.</code> y <code class="cmd">!</code>, y podés poner hasta 8.</p>
+        </li>
+        <li class="tarjeta">
+          <h3>Encender y apagar el bot</h3>
+          <p>Con <code class="cmd">/bot off</code> pausás todos los comandos y con <code class="cmd">/bot on</code> los volvés a prender. Lo pueden hacer el dueño y los administradores que elijas.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="seccion" id="capturas" aria-labelledby="titulo-capturas">
+      <h2 id="titulo-capturas">Capturas</h2>
+      <p class="intro">Una captura por sección de la app.</p>
+      <ul class="galeria" id="galeria">
+        <li class="captura">
+          <img src="img/capturas/inicio.png" width="360" height="780" loading="lazy" alt="Pantalla de inicio de la app la boticaria">
+          <p class="pie-foto">Inicio de la app.</p>
+        </li>
+        <li class="captura">
+          <img src="img/capturas/comandos.png" width="360" height="780" loading="lazy" alt="Pantalla de comandos de la app la boticaria">
+          <p class="pie-foto">Sección de comandos.</p>
+        </li>
+        <li class="captura">
+          <img src="img/capturas/juegos.png" width="360" height="780" loading="lazy" alt="Pantalla de juegos y economía de la app la boticaria">
+          <p class="pie-foto">Sección de juegos y economía.</p>
+        </li>
+        <li class="captura">
+          <img src="img/capturas/propios.png" width="360" height="780" loading="lazy" alt="Pantalla de comandos propios de la app la boticaria">
+          <p class="pie-foto">Sección de comandos propios.</p>
+        </li>
+        <li class="captura">
+          <img src="img/capturas/ia.png" width="360" height="780" loading="lazy" alt="Pantalla del asistente con IA de la app la boticaria">
+          <p class="pie-foto">Sección del asistente con IA.</p>
+        </li>
+        <li class="captura">
+          <img src="img/capturas/ajustes.png" width="360" height="780" loading="lazy" alt="Pantalla de ajustes de la app la boticaria">
+          <p class="pie-foto">Sección de ajustes.</p>
+        </li>
+        <li class="captura">
+          <img src="img/capturas/mas.png" width="360" height="780" loading="lazy" alt="Pantalla Más de la app la boticaria">
+          <p class="pie-foto">Sección Más.</p>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <p>Código y novedades en GitHub:</p>
+    <p><a href="https://github.com/ulises47123/la-boticaria">github.com/ulises47123/la-boticaria</a></p>
+  </footer>
+</body>
+</html>

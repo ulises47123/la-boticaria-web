@@ -1,4 +1,4 @@
-// la boticaria 1.3.1: página de descarga.
+// la boticaria 1.3.2: página de descarga.
 // Las direcciones de descarga están en index.html (atributo href de cada botón, con data-descarga).
 // Este archivo solo oculta las capturas que todavía no existen, para que no queden huecos.
 (function () {
